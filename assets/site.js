@@ -1,5 +1,10 @@
 (() => {
   const $ = (s) => document.querySelector(s);
+  // Footer credit. Set MAKER_URL to the personal site once it is live and the name becomes a link on every page;
+  // until then it stays plain text that shows the full name on hover, focus or tap.
+  const MAKER_URL = '';
+  const maker = document.getElementById('maker');
+  if (maker && MAKER_URL) { maker.href = MAKER_URL; maker.rel = 'author'; maker.removeAttribute('tabindex'); }
   const reduceMQ = matchMedia('(prefers-reduced-motion: reduce)');
   const narrowMQ = matchMedia('(max-width: 760px)');
   const fmt = (n, d = 0) => n.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
