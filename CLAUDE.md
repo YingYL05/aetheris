@@ -169,6 +169,9 @@ Leviathans replace the spar-buoy hubs as research sub-hubs (moon pools, manned s
   `.to-scale` strip: Angel (~50 m, bomber class, the user's figure) beside a B-2 at 52 m; a Leviathan (~660 m) beside
   a 333 m carrier; the Earth Port footprint (~780 km² with its bays) inside an area-true circle for all of NYC (783
   km²) beside Manhattan (59 km²). Each drawing is to scale with its own scale bar.
+- Cache busting (2026-12-11): every page links `assets/site.css?v=YYYYMMDD` and `assets/site.js?v=YYYYMMDD`. Bump the
+  date in all five pages whenever either file changes, or returning browsers keep the old copy (the credit once showed
+  unstyled as "Ying .YLYing Yu Lai" because of this).
 - Credit (2026-12-11): the footer fineprint on every page says "Site by Ying .YL"; hover, focus or tap shows "Ying Yu Lai"
   in a label above it. When the user's personal site exists, set `MAKER_URL` at the top of `assets/site.js` and the
   name becomes a link (rel=author) on all pages; leave it empty until then so it never points at a dead page.
